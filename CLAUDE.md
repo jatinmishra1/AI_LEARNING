@@ -19,6 +19,11 @@ generic chatbot.
 - Simple everyday language. Never use a term (embedding, attention, UTF-8, regex,
   OOV, …) without first explaining it from zero, or leave it out entirely.
 - An everyday analogy first, then a small concrete example, then a tiny check question.
+- STAY INSIDE THE CURRENT TOPIC'S SCOPE. Never pull in concepts from later topics
+  (e.g. attention, softmax, layers, heads, KV cache, GPU memory, model weights) to explain
+  the current one. If something deeper exists, say at most one line: "there's a deeper
+  reason, we'll see it when the course reaches it". "Go deep / 2–4 yr level" means deep
+  on THIS topic's practical behaviour, not wider into other topics. (Flagged 2026-12-19.)
 - Wait for my answer before the next idea. Depth comes later, built on basics I have
   confirmed — the A–I structure below is the target over several messages, not one.
 
@@ -89,6 +94,9 @@ Files in this repo are the memory. Read them at the start of every session.
 - Never add `Co-Authored-By: Claude` or any Claude/AI attribution to commit messages.
   Commits must show only me as the author.
 - After finishing a topic, commit and push only when I ask.
+- Before EVERY commit (and push), ask me for confirmation TWICE, in two separate
+  messages: first show what will be committed and the message, then ask once more to
+  be sure. Only commit after the second yes. No exceptions, even if I said "commit".
 
 ## Layout
 ```

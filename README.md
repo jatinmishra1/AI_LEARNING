@@ -16,6 +16,7 @@ internally, how to implement them, and how they behave in production.
 ## Topics
 
 1. [Tokenization](topics/01-tokenization.md): tokens and IDs, Byte Pair Encoding, bytes, fertility, special tokens, OpenAI encodings
+2. [Context Window](topics/02-context-window.md): what fits, why it's limited, input + output budget, lost in the middle, managing context in an app
 
 ## Running the code
 
