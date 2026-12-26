@@ -17,6 +17,7 @@ internally, how to implement them, and how they behave in production.
 
 1. [Tokenization](topics/01-tokenization.md): tokens and IDs, Byte Pair Encoding, bytes, fertility, special tokens, OpenAI encodings
 2. [Context Window](topics/02-context-window.md): what fits, why it's limited, input + output budget, lost in the middle, managing context in an app
+3. [How machines represent meaning](topics/03-embeddings.md): vectors, one-hot, bag of words, embeddings, cosine similarity, semantic search
 
 ## Running the code
 
